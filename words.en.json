@@ -1,0 +1,2528 @@
+[
+  {
+    "word": "ineluctable",
+    "pos": "adj.",
+    "definition": "Unable to be resisted or avoided; certain to happen.",
+    "register": "formal"
+  },
+  {
+    "word": "equanimity",
+    "pos": "n.",
+    "definition": "Calmness and composure, especially under pressure.",
+    "register": "formal"
+  },
+  {
+    "word": "exhort",
+    "pos": "v.",
+    "definition": "To urge strongly and earnestly to do something.",
+    "register": "persuasive"
+  },
+  {
+    "word": "perspicacious",
+    "pos": "adj.",
+    "definition": "Having keen insight or good judgment.",
+    "register": "formal"
+  },
+  {
+    "word": "limpid",
+    "pos": "adj.",
+    "definition": "Clear and transparent; easily understood.",
+    "register": "vivid"
+  },
+  {
+    "word": "cajole",
+    "pos": "v.",
+    "definition": "To persuade through gentle, flattering, or dishonest talk.",
+    "register": "persuasive"
+  },
+  {
+    "word": "ephemeral",
+    "pos": "adj.",
+    "definition": "Lasting for a very short time.",
+    "register": "vivid"
+  },
+  {
+    "word": "sagacious",
+    "pos": "adj.",
+    "definition": "Showing keen judgment and wisdom.",
+    "register": "formal"
+  },
+  {
+    "word": "galvanize",
+    "pos": "v.",
+    "definition": "To shock or excite someone into sudden action.",
+    "register": "persuasive"
+  },
+  {
+    "word": "nuance",
+    "pos": "n",
+    "definition": "a subtle difference or shade of meaning",
+    "register": "formal"
+  },
+  {
+    "word": "fastidious",
+    "pos": "adj",
+    "definition": "having a strong attention to detail",
+    "register": "formal"
+  },
+  {
+    "word": "crescendo",
+    "pos": "n",
+    "definition": "a gradual increase in volume or intensity",
+    "register": "vivid"
+  },
+  {
+    "word": "malleable",
+    "pos": "adj",
+    "definition": "capable of being shaped or influenced",
+    "register": "persuasive"
+  },
+  {
+    "word": "vacillate",
+    "pos": "v",
+    "definition": "to hesitate or waver in one's decisions",
+    "register": "formal"
+  },
+  {
+    "word": "effervescent",
+    "pos": "adj",
+    "definition": "bubbly or lively",
+    "register": "vivid"
+  },
+  {
+    "word": "enigmatic",
+    "pos": "adj",
+    "definition": "mysterious or difficult to understand",
+    "register": "formal"
+  },
+  {
+    "word": "dichotomy",
+    "pos": "n",
+    "definition": "a division or contrast between two things",
+    "register": "formal"
+  },
+  {
+    "word": "finesse",
+    "pos": "n",
+    "definition": "delicacy and subtlety of performance or skill",
+    "register": "formal"
+  },
+  {
+    "word": "insouciant",
+    "pos": "adj",
+    "definition": "carefree and nonchalant",
+    "register": "vivid"
+  },
+  {
+    "word": "meritocratic",
+    "pos": "adj",
+    "definition": "based on merit or achievement",
+    "register": "formal"
+  },
+  {
+    "word": "rigor",
+    "pos": "n",
+    "definition": "a condition of being thorough or exhaustive",
+    "register": "formal"
+  },
+  {
+    "word": "sagacity",
+    "pos": "n",
+    "definition": "keen discernment or good judgment",
+    "register": "formal"
+  },
+  {
+    "word": "ubiquity",
+    "pos": "n",
+    "definition": "the state of being everywhere at the same time",
+    "register": "formal"
+  },
+  {
+    "word": "vicissitude",
+    "pos": "n",
+    "definition": "a change or variation in circumstances",
+    "register": "formal"
+  },
+  {
+    "word": "voluble",
+    "pos": "adj",
+    "definition": "talkative or loquacious",
+    "register": "vivid"
+  },
+  {
+    "word": "wistful",
+    "pos": "adj",
+    "definition": "feeling a sense of melancholy or longing",
+    "register": "vivid"
+  },
+  {
+    "word": "yearn",
+    "pos": "v",
+    "definition": "to feel a strong desire or longing",
+    "register": "vivid"
+  },
+  {
+    "word": "garrulous",
+    "pos": "adj",
+    "definition": "talkative or loquacious",
+    "register": "vivid"
+  },
+  {
+    "word": "heterogeneous",
+    "pos": "adj",
+    "definition": "diverse or composed of different kinds of things",
+    "register": "formal"
+  },
+  {
+    "word": "inscrutable",
+    "pos": "adj",
+    "definition": "difficult to understand or interpret",
+    "register": "formal"
+  },
+  {
+    "word": "jocular",
+    "pos": "adj",
+    "definition": "humorous or jesting",
+    "register": "vivid"
+  },
+  {
+    "word": "kaleidoscopic",
+    "pos": "adj",
+    "definition": "constantly changing or multicolored",
+    "register": "vivid"
+  },
+  {
+    "word": "luminescent",
+    "pos": "adj",
+    "definition": "glowing with light",
+    "register": "vivid"
+  },
+  {
+    "word": "mellifluous",
+    "pos": "adj",
+    "definition": "having a smooth and sweet sound",
+    "register": "vivid"
+  },
+  {
+    "word": "narrative",
+    "pos": "n",
+    "definition": "a story or account of events",
+    "register": "formal"
+  },
+  {
+    "word": "obfuscate",
+    "pos": "v",
+    "definition": "to make something unclear or difficult to understand",
+    "register": "formal"
+  },
+  {
+    "word": "perfidious",
+    "pos": "adj",
+    "definition": "disloyal or treacherous",
+    "register": "formal"
+  },
+  {
+    "word": "reclusive",
+    "pos": "adj",
+    "definition": "preferring to be alone or avoiding social contact",
+    "register": "formal"
+  },
+  {
+    "word": "sedentary",
+    "pos": "adj",
+    "definition": "spending a lot of time sitting or inactive",
+    "register": "formal"
+  },
+  {
+    "word": "taciturn",
+    "pos": "adj",
+    "definition": "uncommunicative or unforthcoming",
+    "register": "formal"
+  },
+  {
+    "word": "abstruse",
+    "pos": "adj",
+    "definition": "difficult to understand; obscure",
+    "register": "formal"
+  },
+  {
+    "word": "acumen",
+    "pos": "n",
+    "definition": "keenness and quickness of mind",
+    "register": "formal"
+  },
+  {
+    "word": "alacrity",
+    "pos": "n",
+    "definition": "eagerness and speed",
+    "register": "vivid"
+  },
+  {
+    "word": "amulet",
+    "pos": "n",
+    "definition": "an object believed to have magical powers",
+    "register": "vivid"
+  },
+  {
+    "word": "anomaly",
+    "pos": "n",
+    "definition": "something that deviates from the norm",
+    "register": "formal"
+  },
+  {
+    "word": "ardor",
+    "pos": "n",
+    "definition": "great enthusiasm and passion",
+    "register": "vivid"
+  },
+  {
+    "word": "articulate",
+    "pos": "v",
+    "definition": "to express thoughts and ideas clearly",
+    "register": "formal"
+  },
+  {
+    "word": "ascetic",
+    "pos": "adj",
+    "definition": "practicing self-denial and simplicity",
+    "register": "formal"
+  },
+  {
+    "word": "assiduity",
+    "pos": "n",
+    "definition": "diligence and hard work",
+    "register": "formal"
+  },
+  {
+    "word": "audacious",
+    "pos": "adj",
+    "definition": "showing courage and willingness to take risks",
+    "register": "vivid"
+  },
+  {
+    "word": "brusque",
+    "pos": "adj",
+    "definition": "rough and unfriendly in manner",
+    "register": "formal"
+  },
+  {
+    "word": "canny",
+    "pos": "adj",
+    "definition": "shrewd and cautious",
+    "register": "vivid"
+  },
+  {
+    "word": "capricious",
+    "pos": "adj",
+    "definition": "given to sudden and unpredictable changes",
+    "register": "vivid"
+  },
+  {
+    "word": "catharsis",
+    "pos": "n",
+    "definition": "the process of emotional purging",
+    "register": "formal"
+  },
+  {
+    "word": "chameleon",
+    "pos": "n",
+    "definition": "a person who changes their behavior to fit in",
+    "register": "vivid"
+  },
+  {
+    "word": "clarity",
+    "pos": "n",
+    "definition": "the quality of being clear and transparent",
+    "register": "formal"
+  },
+  {
+    "word": "coalesce",
+    "pos": "v",
+    "definition": "to come together and unite",
+    "register": "formal"
+  },
+  {
+    "word": "concise",
+    "pos": "adj",
+    "definition": "brief and to the point",
+    "register": "formal"
+  },
+  {
+    "word": "conjecture",
+    "pos": "n",
+    "definition": "an opinion or guess based on incomplete evidence",
+    "register": "formal"
+  },
+  {
+    "word": "convivial",
+    "pos": "adj",
+    "definition": "friendly and sociable",
+    "register": "vivid"
+  },
+  {
+    "word": "cosmopolitan",
+    "pos": "adj",
+    "definition": "having an international or global outlook",
+    "register": "formal"
+  },
+  {
+    "word": "credulity",
+    "pos": "n",
+    "definition": "a willingness to believe things",
+    "register": "formal"
+  },
+  {
+    "word": "debonair",
+    "pos": "adj",
+    "definition": "charming and suave",
+    "register": "vivid"
+  },
+  {
+    "word": "decorum",
+    "pos": "n",
+    "definition": "polite and respectful behavior",
+    "register": "formal"
+  },
+  {
+    "word": "delineate",
+    "pos": "v",
+    "definition": "to describe or outline something",
+    "register": "formal"
+  },
+  {
+    "word": "demur",
+    "pos": "v",
+    "definition": "to politely refuse or express doubt",
+    "register": "formal"
+  },
+  {
+    "word": "diaphanous",
+    "pos": "adj",
+    "definition": "delicate and filmy",
+    "register": "vivid"
+  },
+  {
+    "word": "dissemble",
+    "pos": "v",
+    "definition": "to hide one's true intentions or feelings",
+    "register": "formal"
+  },
+  {
+    "word": "dulcet",
+    "pos": "adj",
+    "definition": "having a sweet and soothing quality",
+    "register": "vivid"
+  },
+  {
+    "word": "ebullient",
+    "pos": "adj",
+    "definition": "full of energy and enthusiasm",
+    "register": "vivid"
+  },
+  {
+    "word": "efficacy",
+    "pos": "n",
+    "definition": "the ability to produce a desired effect",
+    "register": "formal"
+  },
+  {
+    "word": "elucidate",
+    "pos": "v",
+    "definition": "to explain or clarify something",
+    "register": "formal"
+  },
+  {
+    "word": "enervate",
+    "pos": "v",
+    "definition": "to weaken or drain the energy of someone",
+    "register": "formal"
+  },
+  {
+    "word": "enthrall",
+    "pos": "v",
+    "definition": "to captivate and charm someone",
+    "register": "vivid"
+  },
+  {
+    "word": "ephemeron",
+    "pos": "n",
+    "definition": "something that is transitory or fleeting",
+    "register": "formal"
+  },
+  {
+    "word": "equivocal",
+    "pos": "adj",
+    "definition": "open to multiple interpretations",
+    "register": "formal"
+  },
+  {
+    "word": "exigent",
+    "pos": "adj",
+    "definition": "demanding and exacting",
+    "register": "formal"
+  },
+  {
+    "word": "exuberance",
+    "pos": "n",
+    "definition": "a feeling of energetic and excited enthusiasm",
+    "register": "vivid"
+  },
+  {
+    "word": "abeyance",
+    "pos": "n.",
+    "definition": "A state of temporary disuse or suspension",
+    "register": "formal"
+  },
+  {
+    "word": "accommodate",
+    "pos": "v.",
+    "definition": "To provide something needed or wanted",
+    "register": "formal"
+  },
+  {
+    "word": "acerbic",
+    "pos": "adj.",
+    "definition": "Having a sharp, sour taste or a sharp, critical quality",
+    "register": "vivid"
+  },
+  {
+    "word": "acquiesce",
+    "pos": "v.",
+    "definition": "To agree or consent to something, often reluctantly",
+    "register": "formal"
+  },
+  {
+    "word": "adroit",
+    "pos": "adj.",
+    "definition": "Skilled or clever in a quick and nimble way",
+    "register": "vivid"
+  },
+  {
+    "word": "adumbrate",
+    "pos": "v.",
+    "definition": "To foreshadow or indicate something vaguely",
+    "register": "persuasive"
+  },
+  {
+    "word": "affable",
+    "pos": "adj.",
+    "definition": "Friendly, pleasant, and easy to talk to",
+    "register": "formal"
+  },
+  {
+    "word": "alloy",
+    "pos": "n.",
+    "definition": "A mixture of metals or a mixture of different things",
+    "register": "formal"
+  },
+  {
+    "word": "amenable",
+    "pos": "adj.",
+    "definition": "Willing to accept or respond to something",
+    "register": "formal"
+  },
+  {
+    "word": "anathema",
+    "pos": "n.",
+    "definition": "Something or someone that is strongly disliked or condemned",
+    "register": "persuasive"
+  },
+  {
+    "word": "animate",
+    "pos": "v.",
+    "definition": "To give life or energy to something",
+    "register": "vivid"
+  },
+  {
+    "word": "antipathy",
+    "pos": "n.",
+    "definition": "A strong feeling of dislike or hostility",
+    "register": "formal"
+  },
+  {
+    "word": "apostate",
+    "pos": "n.",
+    "definition": "Someone who has abandoned or rejected their faith or principles",
+    "register": "persuasive"
+  },
+  {
+    "word": "apposite",
+    "pos": "adj.",
+    "definition": "Highly relevant or suitable",
+    "register": "formal"
+  },
+  {
+    "word": "approbation",
+    "pos": "n.",
+    "definition": "Official approval or confirmation",
+    "register": "formal"
+  },
+  {
+    "word": "arcane",
+    "pos": "adj.",
+    "definition": "Mysterious or obscure",
+    "register": "vivid"
+  },
+  {
+    "word": "arduous",
+    "pos": "adj.",
+    "definition": "Requiring a lot of effort or difficulty",
+    "register": "formal"
+  },
+  {
+    "word": "ascendant",
+    "pos": "adj.",
+    "definition": "Rising or increasing in power or influence",
+    "register": "persuasive"
+  },
+  {
+    "word": "asperity",
+    "pos": "n.",
+    "definition": "Harshness or roughness of manner or tone",
+    "register": "vivid"
+  },
+  {
+    "word": "assuage",
+    "pos": "v.",
+    "definition": "To make something less severe or unpleasant",
+    "register": "formal"
+  },
+  {
+    "word": "augury",
+    "pos": "n.",
+    "definition": "A sign or omen of what is to come",
+    "register": "persuasive"
+  },
+  {
+    "word": "auspicious",
+    "pos": "adj.",
+    "definition": "Favorable or promising",
+    "register": "formal"
+  },
+  {
+    "word": "autarky",
+    "pos": "n.",
+    "definition": "A state of being self-sufficient or independent",
+    "register": "formal"
+  },
+  {
+    "word": "benevolent",
+    "pos": "adj.",
+    "definition": "Having or showing a kind and generous attitude",
+    "register": "formal"
+  },
+  {
+    "word": "calumny",
+    "pos": "n.",
+    "definition": "A false and malicious statement",
+    "register": "persuasive"
+  },
+  {
+    "word": "catalyst",
+    "pos": "n.",
+    "definition": "Something that causes a change or accelerates a process",
+    "register": "vivid"
+  },
+  {
+    "word": "chiaroscuro",
+    "pos": "n.",
+    "definition": "An artistic technique using strong contrasts of light and dark",
+    "register": "vivid"
+  },
+  {
+    "word": "cogent",
+    "pos": "adj.",
+    "definition": "Clear and logical in thought or expression",
+    "register": "formal"
+  },
+  {
+    "word": "commiserate",
+    "pos": "v.",
+    "definition": "To feel or express sympathy for someone",
+    "register": "formal"
+  },
+  {
+    "word": "comport",
+    "pos": "v.",
+    "definition": "To behave or conduct oneself in a particular way",
+    "register": "formal"
+  },
+  {
+    "word": "connate",
+    "pos": "adj.",
+    "definition": "Existing from birth or naturally",
+    "register": "vivid"
+  },
+  {
+    "word": "contention",
+    "pos": "n.",
+    "definition": "A claim or assertion, often disputed or argued",
+    "register": "persuasive"
+  },
+  {
+    "word": "contrarian",
+    "pos": "n.",
+    "definition": "Someone who takes an opposing view, often just for the sake of argument",
+    "register": "vivid"
+  },
+  {
+    "word": "convincing",
+    "pos": "adj.",
+    "definition": "Having the power to convince or persuade",
+    "register": "persuasive"
+  },
+  {
+    "word": "crux",
+    "pos": "n.",
+    "definition": "The most important or critical part of something",
+    "register": "formal"
+  },
+  {
+    "word": "deleterious",
+    "pos": "adj.",
+    "definition": "Harmful or damaging",
+    "register": "formal"
+  },
+  {
+    "word": "demonstrable",
+    "pos": "adj.",
+    "definition": "Capable of being proved or shown",
+    "register": "formal"
+  },
+  {
+    "word": "denouement",
+    "pos": "n.",
+    "definition": "The final part of a story or play, where the plot is resolved",
+    "register": "vivid"
+  },
+  {
+    "word": "desultory",
+    "pos": "adj.",
+    "definition": "Lacking a clear or consistent plan or purpose",
+    "register": "formal"
+  },
+  {
+    "word": "meritorious",
+    "pos": "adj",
+    "definition": "deserving praise or reward",
+    "register": "formal"
+  },
+  {
+    "word": "discreet",
+    "pos": "adj",
+    "definition": "careful not to attract attention",
+    "register": "vivid"
+  },
+  {
+    "word": "laudable",
+    "pos": "adj",
+    "definition": "deserving praise or admiration",
+    "register": "formal"
+  },
+  {
+    "word": "nuanced",
+    "pos": "adj",
+    "definition": "having subtle differences or shades of meaning",
+    "register": "persuasive"
+  },
+  {
+    "word": "garrulity",
+    "pos": "n",
+    "definition": "talkativeness or loquaciousness",
+    "register": "vivid"
+  },
+  {
+    "word": "inexorable",
+    "pos": "adj",
+    "definition": "unyielding or unrelenting",
+    "register": "persuasive"
+  },
+  {
+    "word": "inimitable",
+    "pos": "adj",
+    "definition": "unable to be imitated or matched",
+    "register": "formal"
+  },
+  {
+    "word": "luminary",
+    "pos": "n",
+    "definition": "a person who inspires or influences others",
+    "register": "vivid"
+  },
+  {
+    "word": "mitigate",
+    "pos": "v",
+    "definition": "to make something less severe or unpleasant",
+    "register": "formal"
+  },
+  {
+    "word": "oscillation",
+    "pos": "n",
+    "definition": "a repeated movement or fluctuation",
+    "register": "vivid"
+  },
+  {
+    "word": "paradigm",
+    "pos": "n",
+    "definition": "a model or example to follow",
+    "register": "persuasive"
+  },
+  {
+    "word": "precarious",
+    "pos": "adj",
+    "definition": "not safe or secure",
+    "register": "vivid"
+  },
+  {
+    "word": "proclivity",
+    "pos": "n",
+    "definition": "a natural tendency or inclination",
+    "register": "formal"
+  },
+  {
+    "word": "propensity",
+    "pos": "n",
+    "definition": "a natural tendency or inclination",
+    "register": "persuasive"
+  },
+  {
+    "word": "redolent",
+    "pos": "adj",
+    "definition": "having a pleasant or distinctive smell",
+    "register": "vivid"
+  },
+  {
+    "word": "sanctum",
+    "pos": "n",
+    "definition": "a private or sacred place",
+    "register": "formal"
+  },
+  {
+    "word": "sentient",
+    "pos": "adj",
+    "definition": "having the ability to feel or perceive",
+    "register": "vivid"
+  },
+  {
+    "word": "soliloquy",
+    "pos": "n",
+    "definition": "a speech in a play in which a character speaks their thoughts aloud",
+    "register": "persuasive"
+  },
+  {
+    "word": "sophistry",
+    "pos": "n",
+    "definition": "the use of fallacious or deceptive arguments",
+    "register": "formal"
+  },
+  {
+    "word": "spontaneity",
+    "pos": "n",
+    "definition": "the quality of being spontaneous or natural",
+    "register": "vivid"
+  },
+  {
+    "word": "temperament",
+    "pos": "n",
+    "definition": "a person's natural disposition or character",
+    "register": "persuasive"
+  },
+  {
+    "word": "tenacity",
+    "pos": "n",
+    "definition": "the quality of being persistent or stubborn",
+    "register": "formal"
+  },
+  {
+    "word": "ubiquitous",
+    "pos": "adj",
+    "definition": "existing or being everywhere",
+    "register": "formal"
+  },
+  {
+    "word": "vestige",
+    "pos": "n",
+    "definition": "a small part or remnant of something",
+    "register": "vivid"
+  },
+  {
+    "word": "vigilant",
+    "pos": "adj",
+    "definition": "watchful and attentive",
+    "register": "formal"
+  },
+  {
+    "word": "voracious",
+    "pos": "adj",
+    "definition": "having a strong desire or appetite",
+    "register": "vivid"
+  },
+  {
+    "word": "winsome",
+    "pos": "adj",
+    "definition": "charming or attractive",
+    "register": "persuasive"
+  },
+  {
+    "word": "xenophobia",
+    "pos": "n",
+    "definition": "a fear or dislike of people from other countries",
+    "register": "formal"
+  },
+  {
+    "word": "youthful",
+    "pos": "adj",
+    "definition": "having the qualities of youth",
+    "register": "vivid"
+  },
+  {
+    "word": "zestful",
+    "pos": "adj",
+    "definition": "full of energy and enthusiasm",
+    "register": "persuasive"
+  },
+  {
+    "word": "liminal",
+    "pos": "adj",
+    "definition": "Of or relating to a transitional phase or state",
+    "register": "formal"
+  },
+  {
+    "word": "mercurial",
+    "pos": "adj",
+    "definition": "Changing frequently or unpredictably",
+    "register": "vivid"
+  },
+  {
+    "word": "placid",
+    "pos": "adj",
+    "definition": "Peaceful and tranquil",
+    "register": "vivid"
+  },
+  {
+    "word": "prolix",
+    "pos": "adj",
+    "definition": "Using or containing too many words",
+    "register": "formal"
+  },
+  {
+    "word": "serendipity",
+    "pos": "n",
+    "definition": "The occurrence of finding something valuable or delightful when you are not looking for it",
+    "register": "vivid"
+  },
+  {
+    "word": "simulacrum",
+    "pos": "n",
+    "definition": "An image or representation of something",
+    "register": "formal"
+  },
+  {
+    "word": "solitary",
+    "pos": "adj",
+    "definition": " Alone or single",
+    "register": "vivid"
+  },
+  {
+    "word": "torpor",
+    "pos": "n",
+    "definition": "A state of physical or mental inactivity",
+    "register": "vivid"
+  },
+  {
+    "word": "venerable",
+    "pos": "adj",
+    "definition": "Showing respect because of age, character, or achievement",
+    "register": "formal"
+  },
+  {
+    "word": "whimsy",
+    "pos": "n",
+    "definition": "A feeling or mood of lighthearted, fanciful, or playful humor",
+    "register": "vivid"
+  },
+  {
+    "word": "yielding",
+    "pos": "adj",
+    "definition": "Willing to give in or comply",
+    "register": "formal"
+  },
+  {
+    "word": "heliotropism",
+    "pos": "n",
+    "definition": "The phenomenon of plants turning their leaves towards the sun",
+    "register": "formal"
+  },
+  {
+    "word": "kinesics",
+    "pos": "n",
+    "definition": "The study of body language and nonverbal communication",
+    "register": "formal"
+  },
+  {
+    "word": "lachrymose",
+    "pos": "adj",
+    "definition": "Causing or characterized by tears or sadness",
+    "register": "vivid"
+  },
+  {
+    "word": "mumpsimus",
+    "pos": "n",
+    "definition": "A stubborn person who insists on doing something their own way",
+    "register": "vivid"
+  },
+  {
+    "word": "nescient",
+    "pos": "adj",
+    "definition": "Lacking knowledge or awareness",
+    "register": "formal"
+  },
+  {
+    "word": "papillon",
+    "pos": "n",
+    "definition": "A small dog with a butterfly-like appearance",
+    "register": "vivid"
+  },
+  {
+    "word": "quandary",
+    "pos": "n",
+    "definition": "A state of uncertainty or indecision",
+    "register": "formal"
+  },
+  {
+    "word": "sylvan",
+    "pos": "adj",
+    "definition": "Relating to or characteristic of the woods or forest",
+    "register": "vivid"
+  },
+  {
+    "word": "juxtapose",
+    "pos": "v.",
+    "definition": "To place or position side by side",
+    "register": "formal"
+  },
+  {
+    "word": "lissome",
+    "pos": "adj.",
+    "definition": "Slender or supple",
+    "register": "vivid"
+  },
+  {
+    "word": "nascent",
+    "pos": "adj.",
+    "definition": "Just coming into existence or emerging",
+    "register": "formal"
+  },
+  {
+    "word": "petrichor",
+    "pos": "n.",
+    "definition": "A pleasant earthy smell after rain",
+    "register": "vivid"
+  },
+  {
+    "word": "redouble",
+    "pos": "v.",
+    "definition": "To increase or intensify something",
+    "register": "persuasive"
+  },
+  {
+    "word": "refractory",
+    "pos": "adj.",
+    "definition": "Stubborn or uncooperative",
+    "register": "formal"
+  },
+  {
+    "word": "serpentine",
+    "pos": "adj.",
+    "definition": "Winding or curved like a snake",
+    "register": "vivid"
+  },
+  {
+    "word": "synergy",
+    "pos": "n.",
+    "definition": "The interaction or cooperation of two or more agents",
+    "register": "formal"
+  },
+  {
+    "word": "tintinnabulation",
+    "pos": "n.",
+    "definition": "A ringing or tinkling sound, especially of a bell",
+    "register": "vivid"
+  },
+  {
+    "word": "truculent",
+    "pos": "adj.",
+    "definition": "Aggressive or fierce",
+    "register": "vivid"
+  },
+  {
+    "word": "umbrage",
+    "pos": "n.",
+    "definition": "A feeling of offense or annoyance",
+    "register": "formal"
+  },
+  {
+    "word": "volatile",
+    "pos": "adj.",
+    "definition": "Likely to change or explode",
+    "register": "vivid"
+  },
+  {
+    "word": "xyloid",
+    "pos": "adj.",
+    "definition": "Resembling or relating to wood",
+    "register": "formal"
+  },
+  {
+    "word": "eructation",
+    "pos": "n",
+    "definition": "a belch",
+    "register": "formal"
+  },
+  {
+    "word": "exuberant",
+    "pos": "adj",
+    "definition": "full of energy and enthusiasm",
+    "register": "vivid"
+  },
+  {
+    "word": "florid",
+    "pos": "adj",
+    "definition": "having a lot of elaborate or flowery language",
+    "register": "formal"
+  },
+  {
+    "word": "gallimaufry",
+    "pos": "n",
+    "definition": "a dish made from a mixture of leftover food",
+    "register": "vivid"
+  },
+  {
+    "word": "intractable",
+    "pos": "adj",
+    "definition": "difficult to control or manage",
+    "register": "formal"
+  },
+  {
+    "word": "lachrymal",
+    "pos": "adj",
+    "definition": "related to tears or crying",
+    "register": "formal"
+  },
+  {
+    "word": "mordant",
+    "pos": "adj",
+    "definition": "having a sharp or biting quality",
+    "register": "vivid"
+  },
+  {
+    "word": "nugatory",
+    "pos": "adj",
+    "definition": "of little or no value",
+    "register": "formal"
+  },
+  {
+    "word": "obdurate",
+    "pos": "adj",
+    "definition": "stubborn or unyielding",
+    "register": "formal"
+  },
+  {
+    "word": "pertinacious",
+    "pos": "adj",
+    "definition": "persistent or stubborn",
+    "register": "formal"
+  },
+  {
+    "word": "puckish",
+    "pos": "adj",
+    "definition": "playful or mischievous",
+    "register": "vivid"
+  },
+  {
+    "word": "redacted",
+    "pos": "v",
+    "definition": "edited or censored",
+    "register": "formal"
+  },
+  {
+    "word": "solicitous",
+    "pos": "adj",
+    "definition": "showing concern or care for someone or something",
+    "register": "formal"
+  },
+  {
+    "word": "vivacious",
+    "pos": "adj",
+    "definition": "full of energy and enthusiasm",
+    "register": "vivid"
+  },
+  {
+    "word": "xanthic",
+    "pos": "adj",
+    "definition": "having a yellowish or blonde color",
+    "register": "formal"
+  },
+  {
+    "word": "yare",
+    "pos": "adj",
+    "definition": "quick or agile",
+    "register": "vivid"
+  },
+  {
+    "word": "zymurgy",
+    "pos": "n",
+    "definition": "the study of fermentation in brewing",
+    "register": "formal"
+  },
+  {
+    "word": "dissident",
+    "pos": "n",
+    "definition": "a person who disagrees with an established authority",
+    "register": "formal"
+  },
+  {
+    "word": "gymnosophy",
+    "pos": "n",
+    "definition": "a system of philosophy that emphasizes spiritual exercise",
+    "register": "formal"
+  },
+  {
+    "word": "lethargic",
+    "pos": "adj",
+    "definition": "lacking energy and enthusiasm",
+    "register": "formal"
+  },
+  {
+    "word": "quixotic",
+    "pos": "adj",
+    "definition": "extravagantly chivalrous or romantic",
+    "register": "vivid"
+  },
+  {
+    "word": "yonder",
+    "pos": "adv",
+    "definition": "at a distance, either physically or metaphorically",
+    "register": "vivid"
+  },
+  {
+    "word": "heterodoxy",
+    "pos": "n",
+    "definition": "a belief or opinion that is contrary to established doctrine",
+    "register": "formal"
+  },
+  {
+    "word": "inured",
+    "pos": "v",
+    "definition": "to make someone accustomed to something unpleasant",
+    "register": "formal"
+  },
+  {
+    "word": "jargonelle",
+    "pos": "n",
+    "definition": "a type of pear",
+    "register": "formal"
+  },
+  {
+    "word": "kibitzer",
+    "pos": "n",
+    "definition": "a person who offers unwanted or unsolicited advice",
+    "register": "persuasive"
+  },
+  {
+    "word": "lucubration",
+    "pos": "n",
+    "definition": "a piece of writing, especially one that is lengthy and elaborate",
+    "register": "formal"
+  },
+  {
+    "word": "magnanimous",
+    "pos": "adj",
+    "definition": "generous and noble in spirit",
+    "register": "formal"
+  },
+  {
+    "word": "narcissism",
+    "pos": "n",
+    "definition": "excessive self-love or self-admiration",
+    "register": "formal"
+  },
+  {
+    "word": "oscillate",
+    "pos": "v",
+    "definition": "to move back and forth, especially in a regular and repeated motion",
+    "register": "formal"
+  },
+  {
+    "word": "garrulousness",
+    "pos": "n",
+    "definition": "talkativeness or loquaciousness",
+    "register": "vivid"
+  },
+  {
+    "word": "languid",
+    "pos": "adj",
+    "definition": "lacking energy or enthusiasm",
+    "register": "vivid"
+  },
+  {
+    "word": "melodious",
+    "pos": "adj",
+    "definition": "having a smooth and sweet sound",
+    "register": "vivid"
+  },
+  {
+    "word": "winsomely",
+    "pos": "adv",
+    "definition": "in a charming or attractive way",
+    "register": "vivid"
+  },
+  {
+    "word": "yearning",
+    "pos": "n",
+    "definition": "a strong and often unfulfilled desire",
+    "register": "vivid"
+  },
+  {
+    "word": "zealous",
+    "pos": "adj",
+    "definition": "showing enthusiastic and dedicated support",
+    "register": "persuasive"
+  },
+  {
+    "word": "thixotropy",
+    "pos": "n",
+    "definition": "the property of a fluid that becomes less viscous when agitated",
+    "register": "formal"
+  },
+  {
+    "word": "velleity",
+    "pos": "n",
+    "definition": "a mild or slight desire",
+    "register": "formal"
+  },
+  {
+    "word": "selenite",
+    "pos": "n",
+    "definition": "a type of crystal formed from the evaporation of salt water",
+    "register": "formal"
+  },
+  {
+    "word": "cymotrichous",
+    "pos": "adj",
+    "definition": "having wavy or curly hair",
+    "register": "vivid"
+  },
+  {
+    "word": "ultracrepidarian",
+    "pos": "n",
+    "definition": "a person who gives opinions on matters beyond their knowledge",
+    "register": "formal"
+  },
+  {
+    "word": "borborygmi",
+    "pos": "n",
+    "definition": "rumbling noises produced by the movement of gas through the intestines",
+    "register": "formal"
+  },
+  {
+    "word": "chiaroscurist",
+    "pos": "n",
+    "definition": "an artist who specializes in the use of chiaroscuro",
+    "register": "formal"
+  },
+  {
+    "word": "scintillating",
+    "pos": "adj",
+    "definition": "brilliant or sparkling",
+    "register": "vivid"
+  },
+  {
+    "word": "debilitate",
+    "pos": "v",
+    "definition": "to weaken or enfeeble",
+    "register": "formal"
+  },
+  {
+    "word": "lissom",
+    "pos": "adj",
+    "definition": "slender or supple",
+    "register": "formal"
+  },
+  {
+    "word": "quandarious",
+    "pos": "adj",
+    "definition": "uncertain or ambiguous",
+    "register": "formal"
+  },
+  {
+    "word": "winsomness",
+    "pos": "n",
+    "definition": "the quality of being charming or attractive",
+    "register": "vivid"
+  },
+  {
+    "word": "yearnful",
+    "pos": "adj",
+    "definition": "feeling a strong desire or longing",
+    "register": "vivid"
+  },
+  {
+    "word": "zephyrine",
+    "pos": "adj",
+    "definition": "relating to or resembling a gentle breeze",
+    "register": "vivid"
+  },
+  {
+    "word": "emollient",
+    "pos": "n",
+    "definition": "a substance that softens or soothes",
+    "register": "formal"
+  },
+  {
+    "word": "heterochromatic",
+    "pos": "adj",
+    "definition": "having different colors",
+    "register": "formal"
+  },
+  {
+    "word": "infundibuliform",
+    "pos": "adj",
+    "definition": "shaped like a funnel",
+    "register": "formal"
+  },
+  {
+    "word": "jargonistic",
+    "pos": "adj",
+    "definition": "using or characterized by jargon",
+    "register": "formal"
+  },
+  {
+    "word": "kymographic",
+    "pos": "adj",
+    "definition": "relating to the recording of waves or movements",
+    "register": "formal"
+  },
+  {
+    "word": "lymphatic",
+    "pos": "adj",
+    "definition": "relating to the lymphatic system",
+    "register": "formal"
+  },
+  {
+    "word": "magniloquent",
+    "pos": "adj",
+    "definition": "using or characterized by grand or pompous language",
+    "register": "formal"
+  },
+  {
+    "word": "nihilistic",
+    "pos": "adj",
+    "definition": "having or expressing a belief that life is meaningless",
+    "register": "persuasive"
+  },
+  {
+    "word": "luminous",
+    "pos": "adj",
+    "definition": "glowing with light; radiant",
+    "register": "formal"
+  },
+  {
+    "word": "nimble",
+    "pos": "adj",
+    "definition": "quick and light in movement or action",
+    "register": "persuasive"
+  },
+  {
+    "word": "zest",
+    "pos": "n",
+    "definition": "a quality of excitement and enthusiasm",
+    "register": "persuasive"
+  },
+  {
+    "word": "cachet",
+    "pos": "n",
+    "definition": "a quality of prestige or attractiveness",
+    "register": "persuasive"
+  },
+  {
+    "word": "heterogamous",
+    "pos": "adj",
+    "definition": "having different kinds of flowers or reproductive structures",
+    "register": "formal"
+  },
+  {
+    "word": "juvenile",
+    "pos": "adj",
+    "definition": "relating to or characteristic of young people",
+    "register": "vivid"
+  },
+  {
+    "word": "kibosh",
+    "pos": "n",
+    "definition": "a situation or circumstance that spoils or ruins something",
+    "register": "persuasive"
+  },
+  {
+    "word": "gymnosophical",
+    "pos": "adj",
+    "definition": "relating to the practice of yoga or meditation",
+    "register": "formal"
+  },
+  {
+    "word": "limbic",
+    "pos": "adj",
+    "definition": "relating to the part of the brain that controls emotions",
+    "register": "formal"
+  },
+  {
+    "word": "querulous",
+    "pos": "adj",
+    "definition": "complaining or argumentative",
+    "register": "persuasive"
+  },
+  {
+    "word": "yearly",
+    "pos": "adv",
+    "definition": "happening or done once a year",
+    "register": "formal"
+  },
+  {
+    "word": "gallant",
+    "pos": "adj",
+    "definition": "polite and courteous, especially to women",
+    "register": "formal"
+  },
+  {
+    "word": "ichthyosaur",
+    "pos": "n",
+    "definition": "a prehistoric marine reptile",
+    "register": "vivid"
+  },
+  {
+    "word": "jargon",
+    "pos": "n",
+    "definition": "specialized or technical language",
+    "register": "formal"
+  },
+  {
+    "word": "narcissus",
+    "pos": "n",
+    "definition": "a type of flower or a person who is self-absorbed",
+    "register": "vivid"
+  },
+  {
+    "word": "pellucid",
+    "pos": "adj",
+    "definition": "transparent or easy to understand",
+    "register": "formal"
+  },
+  {
+    "word": "xenophobic",
+    "pos": "adj",
+    "definition": "having a fear or dislike of people from other countries",
+    "register": "formal"
+  },
+  {
+    "word": "fluctuation",
+    "pos": "n",
+    "definition": "a change or variation in something",
+    "register": "formal"
+  },
+  {
+    "word": "heterochromia",
+    "pos": "n",
+    "definition": "a condition where the eyes have different colors",
+    "register": "formal"
+  },
+  {
+    "word": "infinitesimal",
+    "pos": "adj",
+    "definition": "extremely small",
+    "register": "formal"
+  },
+  {
+    "word": "jocularity",
+    "pos": "n",
+    "definition": "good-natured humor and jesting",
+    "register": "persuasive"
+  },
+  {
+    "word": "kinesiology",
+    "pos": "n",
+    "definition": "the study of human movement and exercise",
+    "register": "formal"
+  },
+  {
+    "word": "lachrymary",
+    "pos": "adj",
+    "definition": "causing tears or sadness",
+    "register": "vivid"
+  },
+  {
+    "word": "nihilism",
+    "pos": "n",
+    "definition": "the belief that life has no meaning or value",
+    "register": "formal"
+  },
+  {
+    "word": "oleaginous",
+    "pos": "adj",
+    "definition": "smooth and oily in manner",
+    "register": "formal"
+  },
+  {
+    "word": "enfranchise",
+    "pos": "v",
+    "definition": "to give someone the right to vote",
+    "register": "formal"
+  },
+  {
+    "word": "duress",
+    "pos": "n",
+    "definition": "a state of being forced to do something against one's will",
+    "register": "formal"
+  },
+  {
+    "word": "exacerbate",
+    "pos": "v",
+    "definition": "to make a problem or situation worse",
+    "register": "formal"
+  },
+  {
+    "word": "expedient",
+    "pos": "adj",
+    "definition": "convenient or practical, but not necessarily moral or ethical",
+    "register": "formal"
+  },
+  {
+    "word": "fatuous",
+    "pos": "adj",
+    "definition": "foolish or silly",
+    "register": "persuasive"
+  },
+  {
+    "word": "invidious",
+    "pos": "adj",
+    "definition": "causing resentment or ill will",
+    "register": "formal"
+  },
+  {
+    "word": "lucrative",
+    "pos": "adj",
+    "definition": "profitable or financially rewarding",
+    "register": "formal"
+  },
+  {
+    "word": "mendacious",
+    "pos": "adj",
+    "definition": "dishonest or untruthful",
+    "register": "persuasive"
+  },
+  {
+    "word": "nostrum",
+    "pos": "n",
+    "definition": "a remedy or solution, especially one that is ineffective or quackish",
+    "register": "vivid"
+  },
+  {
+    "word": "perfidy",
+    "pos": "n",
+    "definition": "disloyalty or treachery",
+    "register": "persuasive"
+  },
+  {
+    "word": "pervasive",
+    "pos": "adj",
+    "definition": "widespread or common, often in a way that is difficult to escape or avoid",
+    "register": "formal"
+  },
+  {
+    "word": "recidivism",
+    "pos": "n",
+    "definition": "the tendency to repeat a behavior or crime, often after being punished or treated",
+    "register": "formal"
+  },
+  {
+    "word": "salient",
+    "pos": "adj",
+    "definition": "standing out or noticeable, often in a striking or impressive way",
+    "register": "vivid"
+  },
+  {
+    "word": "sanctimonious",
+    "pos": "adj",
+    "definition": "having or showing a hypocritical or self-righteous attitude",
+    "register": "persuasive"
+  },
+  {
+    "word": "sententious",
+    "pos": "adj",
+    "definition": "given to making excessive or overly moralistic statements",
+    "register": "formal"
+  },
+  {
+    "word": "solipsistic",
+    "pos": "adj",
+    "definition": "having a self-centered or egotistical attitude",
+    "register": "formal"
+  },
+  {
+    "word": "specious",
+    "pos": "adj",
+    "definition": "having a false or deceptive appearance of truth or validity",
+    "register": "persuasive"
+  },
+  {
+    "word": "tenacious",
+    "pos": "adj",
+    "definition": "holding firmly to a goal or objective, often in the face of obstacles or challenges",
+    "register": "vivid"
+  },
+  {
+    "word": "trenchant",
+    "pos": "adj",
+    "definition": "having a sharp or incisive quality, often in a way that is effective or impressive",
+    "register": "vivid"
+  },
+  {
+    "word": "vilify",
+    "pos": "v",
+    "definition": "to speak or write about someone or something in a very critical or abusive way",
+    "register": "persuasive"
+  },
+  {
+    "word": "bolster",
+    "pos": "v",
+    "definition": "support or reinforce something",
+    "register": "persuasive"
+  },
+  {
+    "word": "xenial",
+    "pos": "adj",
+    "definition": "friendly or hospitable to guests or strangers",
+    "register": "formal"
+  },
+  {
+    "word": "callow",
+    "pos": "adj",
+    "definition": "lacking experience or maturity",
+    "register": "formal"
+  },
+  {
+    "word": "habituating",
+    "pos": "v",
+    "definition": "accustoming someone to something",
+    "register": "formal"
+  },
+  {
+    "word": "incisive",
+    "pos": "adj",
+    "definition": "having a sharp or keen quality",
+    "register": "formal"
+  },
+  {
+    "word": "luminosity",
+    "pos": "n",
+    "definition": "the quality of giving off light",
+    "register": "vivid"
+  },
+  {
+    "word": "magnanimity",
+    "pos": "n",
+    "definition": "generosity or nobility of spirit",
+    "register": "formal"
+  },
+  {
+    "word": "ratiocination",
+    "pos": "n",
+    "definition": "the process of reasoning or thinking",
+    "register": "formal"
+  },
+  {
+    "word": "inextricable",
+    "pos": "adj",
+    "definition": "impossible to disentangle or separate",
+    "register": "formal"
+  },
+  {
+    "word": "urbane",
+    "pos": "adj",
+    "definition": "sophisticated and refined in manner",
+    "register": "formal"
+  },
+  {
+    "word": "dexterous",
+    "pos": "adj",
+    "definition": "skillful or adept with one's hands",
+    "register": "formal"
+  },
+  {
+    "word": "mendicant",
+    "pos": "n",
+    "definition": "a beggar or person who asks for charity",
+    "register": "formal"
+  },
+  {
+    "word": "rebarbative",
+    "pos": "adj",
+    "definition": "unpleasant or irritating",
+    "register": "formal"
+  },
+  {
+    "word": "assiduous",
+    "pos": "adj",
+    "definition": "diligent and persistent",
+    "register": "formal"
+  },
+  {
+    "word": "augment",
+    "pos": "v",
+    "definition": "to increase or add to something",
+    "register": "formal"
+  },
+  {
+    "word": "buoyancy",
+    "pos": "n",
+    "definition": "the ability to float or rise",
+    "register": "vivid"
+  },
+  {
+    "word": "coherence",
+    "pos": "n",
+    "definition": "the quality of being logical and consistent",
+    "register": "formal"
+  },
+  {
+    "word": "conundrum",
+    "pos": "n",
+    "definition": "a puzzle or problem",
+    "register": "formal"
+  },
+  {
+    "word": "enclave",
+    "pos": "n",
+    "definition": "a small area or community within a larger one",
+    "register": "formal"
+  },
+  {
+    "word": "ennui",
+    "pos": "n",
+    "definition": "a feeling of listlessness and boredom",
+    "register": "formal"
+  },
+  {
+    "word": "intransigent",
+    "pos": "adj",
+    "definition": "unwilling to compromise or change",
+    "register": "formal"
+  },
+  {
+    "word": "inveterate",
+    "pos": "adj",
+    "definition": "long-standing or habitual",
+    "register": "formal"
+  },
+  {
+    "word": "malleability",
+    "pos": "n",
+    "definition": "the ability to be shaped or molded",
+    "register": "formal"
+  },
+  {
+    "word": "misanthrope",
+    "pos": "n",
+    "definition": "a person who dislikes or distrusts humanity",
+    "register": "formal"
+  },
+  {
+    "word": "placate",
+    "pos": "v",
+    "definition": "to appease or calm someone",
+    "register": "persuasive"
+  },
+  {
+    "word": "profound",
+    "pos": "adj",
+    "definition": "having a great deal of depth or insight",
+    "register": "formal"
+  },
+  {
+    "word": "pungent",
+    "pos": "adj",
+    "definition": "having a strong or sharp smell",
+    "register": "vivid"
+  },
+  {
+    "word": "solipsism",
+    "pos": "n",
+    "definition": "the theory that only one's own mind is sure to exist",
+    "register": "formal"
+  },
+  {
+    "word": "specimen",
+    "pos": "n",
+    "definition": "an example or sample of something",
+    "register": "formal"
+  },
+  {
+    "word": "stratagem",
+    "pos": "n",
+    "definition": "a plan or tactic for achieving something",
+    "register": "formal"
+  },
+  {
+    "word": "stupefy",
+    "pos": "v",
+    "definition": "to amaze or astonish someone",
+    "register": "vivid"
+  },
+  {
+    "word": "sycophant",
+    "pos": "n",
+    "definition": "a person who tries to win favor by flattering people",
+    "register": "formal"
+  },
+  {
+    "word": "temperance",
+    "pos": "n",
+    "definition": "moderation or self-control",
+    "register": "formal"
+  },
+  {
+    "word": "tenuous",
+    "pos": "adj",
+    "definition": "very weak or slight",
+    "register": "formal"
+  },
+  {
+    "word": "transient",
+    "pos": "adj",
+    "definition": "lasting for a short time",
+    "register": "formal"
+  },
+  {
+    "word": "veracity",
+    "pos": "n",
+    "definition": "the quality of being truthful or honest",
+    "register": "formal"
+  },
+  {
+    "word": "exacerbation",
+    "pos": "n",
+    "definition": "the act of making a problem worse",
+    "register": "formal"
+  },
+  {
+    "word": "incongruous",
+    "pos": "adj",
+    "definition": "not matching or fitting together",
+    "register": "formal"
+  },
+  {
+    "word": "intransigence",
+    "pos": "n",
+    "definition": "refusal to compromise or change",
+    "register": "formal"
+  },
+  {
+    "word": "introspective",
+    "pos": "adj",
+    "definition": "examining one's own thoughts and feelings",
+    "register": "formal"
+  },
+  {
+    "word": "mendacity",
+    "pos": "n",
+    "definition": "the act of lying or dishonesty",
+    "register": "formal"
+  },
+  {
+    "word": "obfuscation",
+    "pos": "n",
+    "definition": "the act of making something unclear or difficult to understand",
+    "register": "formal"
+  },
+  {
+    "word": "polemical",
+    "pos": "adj",
+    "definition": "relating to controversy or debate",
+    "register": "formal"
+  },
+  {
+    "word": "precipitous",
+    "pos": "adj",
+    "definition": "done without careful thought or consideration",
+    "register": "formal"
+  },
+  {
+    "word": "recondite",
+    "pos": "adj",
+    "definition": "difficult to understand or obscure",
+    "register": "formal"
+  },
+  {
+    "word": "temerity",
+    "pos": "n",
+    "definition": "the act of showing excessive confidence or boldness",
+    "register": "formal"
+  },
+  {
+    "word": "ingenuous",
+    "pos": "adj",
+    "definition": "sincere and honest, without cunning or deceit",
+    "register": "vivid"
+  },
+  {
+    "word": "insularity",
+    "pos": "n",
+    "definition": "the state of being isolated or detached from others",
+    "register": "formal"
+  },
+  {
+    "word": "incongruity",
+    "pos": "n",
+    "definition": "The state of being inconsistent or inappropriate",
+    "register": "formal"
+  },
+  {
+    "word": "efficacious",
+    "pos": "adj",
+    "definition": "Producing the desired effect",
+    "register": "formal"
+  },
+  {
+    "word": "finespun",
+    "pos": "adj",
+    "definition": "Delicately subtle or refined",
+    "register": "formal"
+  },
+  {
+    "word": "scurrilous",
+    "pos": "adj",
+    "definition": "Using or containing abusive language",
+    "register": "persuasive"
+  },
+  {
+    "word": "munificent",
+    "pos": "adj",
+    "definition": "Generous or liberal in giving",
+    "register": "formal"
+  },
+  {
+    "word": "erudite",
+    "pos": "adj",
+    "definition": "Having or showing knowledge and learning",
+    "register": "formal"
+  },
+  {
+    "word": "incorrigible",
+    "pos": "adj",
+    "definition": "Impossible to correct or reform",
+    "register": "formal"
+  },
+  {
+    "word": "glib",
+    "pos": "adj",
+    "definition": "Fluent but insincere or lacking in depth",
+    "register": "vivid"
+  },
+  {
+    "word": "nexus",
+    "pos": "n",
+    "definition": "A connection or link between things",
+    "register": "formal"
+  },
+  {
+    "word": "sartorial",
+    "pos": "adj",
+    "definition": "Relating to clothes or style of dress",
+    "register": "formal"
+  },
+  {
+    "word": "aphorism",
+    "pos": "n",
+    "definition": "a short, memorable saying",
+    "register": "formal"
+  },
+  {
+    "word": "artifice",
+    "pos": "n",
+    "definition": "a clever or skillful trick",
+    "register": "persuasive"
+  },
+  {
+    "word": "audacity",
+    "pos": "n",
+    "definition": "boldness or willingness to take risks",
+    "register": "vivid"
+  },
+  {
+    "word": "benevolence",
+    "pos": "n",
+    "definition": "a desire to do good",
+    "register": "formal"
+  },
+  {
+    "word": "candor",
+    "pos": "n",
+    "definition": "honesty or openness",
+    "register": "formal"
+  },
+  {
+    "word": "catalog",
+    "pos": "n",
+    "definition": "a list or collection of items",
+    "register": "formal"
+  },
+  {
+    "word": "clairvoyance",
+    "pos": "n",
+    "definition": "the ability to perceive things beyond normal senses",
+    "register": "persuasive"
+  },
+  {
+    "word": "coercion",
+    "pos": "n",
+    "definition": "the use of force or pressure to achieve a goal",
+    "register": "formal"
+  },
+  {
+    "word": "complacency",
+    "pos": "n",
+    "definition": "a feeling of contentment or self-satisfaction",
+    "register": "formal"
+  },
+  {
+    "word": "conciliatory",
+    "pos": "adj",
+    "definition": "intended to placate or soothe",
+    "register": "persuasive"
+  },
+  {
+    "word": "confidant",
+    "pos": "n",
+    "definition": "a person with whom one shares secrets",
+    "register": "formal"
+  },
+  {
+    "word": "diffidence",
+    "pos": "n",
+    "definition": "a lack of confidence or self-assurance",
+    "register": "formal"
+  },
+  {
+    "word": "diligence",
+    "pos": "n",
+    "definition": "careful and consistent effort",
+    "register": "formal"
+  },
+  {
+    "word": "ebullience",
+    "pos": "n",
+    "definition": "a lively and enthusiastic quality",
+    "register": "vivid"
+  },
+  {
+    "word": "enmity",
+    "pos": "n",
+    "definition": "a state of hostility or ill will",
+    "register": "formal"
+  },
+  {
+    "word": "equivocation",
+    "pos": "n",
+    "definition": "the use of ambiguous language",
+    "register": "persuasive"
+  },
+  {
+    "word": "erstwhile",
+    "pos": "adv",
+    "definition": "at a former time",
+    "register": "formal"
+  },
+  {
+    "word": "exasperation",
+    "pos": "n",
+    "definition": "a feeling of intense frustration",
+    "register": "vivid"
+  },
+  {
+    "word": "exigency",
+    "pos": "n",
+    "definition": "a pressing or urgent need",
+    "register": "formal"
+  },
+  {
+    "word": "expediency",
+    "pos": "n",
+    "definition": "the quality of being convenient or practical",
+    "register": "formal"
+  },
+  {
+    "word": "flagrant",
+    "pos": "adj",
+    "definition": "conspicuously bad or offensive",
+    "register": "vivid"
+  },
+  {
+    "word": "hubris",
+    "pos": "n",
+    "definition": "excessive pride or arrogance",
+    "register": "formal"
+  },
+  {
+    "word": "inconsistency",
+    "pos": "n",
+    "definition": "a lack of harmony or coherence",
+    "register": "formal"
+  },
+  {
+    "word": "intuition",
+    "pos": "n",
+    "definition": "the ability to acquire knowledge without reasoning",
+    "register": "persuasive"
+  },
+  {
+    "word": "judicious",
+    "pos": "adj",
+    "definition": "having or showing good judgment",
+    "register": "formal"
+  },
+  {
+    "word": "lucidity",
+    "pos": "n",
+    "definition": "clarity or transparency of thought or expression",
+    "register": "formal"
+  },
+  {
+    "word": "meticulous",
+    "pos": "adj",
+    "definition": "showing great attention to detail",
+    "register": "formal"
+  },
+  {
+    "word": "murmuration",
+    "pos": "n",
+    "definition": "a low, indistinct, and continuous sound",
+    "register": "vivid"
+  },
+  {
+    "word": "obduracy",
+    "pos": "n",
+    "definition": "the quality of being stubborn or unyielding",
+    "register": "formal"
+  },
+  {
+    "word": "omniscient",
+    "pos": "adj",
+    "definition": "having complete or universal knowledge",
+    "register": "formal"
+  },
+  {
+    "word": "parsimony",
+    "pos": "n",
+    "definition": "the quality of being frugal or stingy",
+    "register": "formal"
+  },
+  {
+    "word": "permeate",
+    "pos": "v",
+    "definition": "to spread or flow throughout",
+    "register": "formal"
+  },
+  {
+    "word": "petulant",
+    "pos": "adj",
+    "definition": "having a sulky or irritable mood",
+    "register": "vivid"
+  },
+  {
+    "word": "phlegmatic",
+    "pos": "adj",
+    "definition": "having a calm and unemotional nature",
+    "register": "formal"
+  },
+  {
+    "word": "placidity",
+    "pos": "n",
+    "definition": "a state of calmness or serenity",
+    "register": "formal"
+  },
+  {
+    "word": "polemic",
+    "pos": "n",
+    "definition": "a controversial or argumentative writing",
+    "register": "persuasive"
+  },
+  {
+    "word": "portentous",
+    "pos": "adj",
+    "definition": "giving a sign or warning of something",
+    "register": "vivid"
+  },
+  {
+    "word": "pragmatic",
+    "pos": "adj",
+    "definition": "practical and sensible",
+    "register": "formal"
+  },
+  {
+    "word": "precipitate",
+    "pos": "v",
+    "definition": "to cause something to happen suddenly",
+    "register": "formal"
+  },
+  {
+    "word": "procrustean",
+    "pos": "adj",
+    "definition": "enforcing uniformity or conformity",
+    "register": "formal"
+  },
+  {
+    "word": "prosaic",
+    "pos": "adj",
+    "definition": "lacking imagination or interest",
+    "register": "formal"
+  },
+  {
+    "word": "puissance",
+    "pos": "n",
+    "definition": "power or strength",
+    "register": "formal"
+  },
+  {
+    "word": "redundancy",
+    "pos": "n",
+    "definition": "the state of being no longer needed or useful",
+    "register": "formal"
+  },
+  {
+    "word": "remiss",
+    "pos": "adj",
+    "definition": "neglectful or careless",
+    "register": "formal"
+  },
+  {
+    "word": "reprobate",
+    "pos": "n",
+    "definition": "a person who is considered to be bad or immoral",
+    "register": "formal"
+  },
+  {
+    "word": "resilience",
+    "pos": "n",
+    "definition": "the ability to withstand or recover from difficult conditions",
+    "register": "formal"
+  },
+  {
+    "word": "salubrious",
+    "pos": "adj",
+    "definition": "promoting health or well-being",
+    "register": "formal"
+  },
+  {
+    "word": "sanctity",
+    "pos": "n",
+    "definition": "the state of being holy or sacred",
+    "register": "formal"
+  },
+  {
+    "word": "scintilla",
+    "pos": "n",
+    "definition": "a small spark or glimmer",
+    "register": "vivid"
+  },
+  {
+    "word": "sentimental",
+    "pos": "adj",
+    "definition": "excessively emotional or nostalgic",
+    "register": "vivid"
+  },
+  {
+    "word": "solicitude",
+    "pos": "n",
+    "definition": "a feeling of concern or care",
+    "register": "formal"
+  },
+  {
+    "word": "staid",
+    "pos": "adj",
+    "definition": "serious and unadventurous",
+    "register": "formal"
+  },
+  {
+    "word": "stoicism",
+    "pos": "n",
+    "definition": "the endurance of pain or hardship without complaint",
+    "register": "formal"
+  },
+  {
+    "word": "subliminal",
+    "pos": "adj",
+    "definition": "below the threshold of conscious awareness",
+    "register": "formal"
+  },
+  {
+    "word": "sycophancy",
+    "pos": "n",
+    "definition": "the behavior of trying to win favor by flattering people",
+    "register": "formal"
+  },
+  {
+    "word": "timorous",
+    "pos": "adj",
+    "definition": "fearful or timid",
+    "register": "vivid"
+  },
+  {
+    "word": "transience",
+    "pos": "n",
+    "definition": "the state of being temporary or fleeting",
+    "register": "formal"
+  },
+  {
+    "word": "tribulation",
+    "pos": "n",
+    "definition": "a state of great trouble or suffering",
+    "register": "formal"
+  },
+  {
+    "word": "unwavering",
+    "pos": "adj",
+    "definition": "firm or unshakeable",
+    "register": "formal"
+  },
+  {
+    "word": "verbiage",
+    "pos": "n",
+    "definition": "an excessive or insincere use of words",
+    "register": "formal"
+  },
+  {
+    "word": "vigilance",
+    "pos": "n",
+    "definition": "the state of being watchful or attentive",
+    "register": "formal"
+  },
+  {
+    "word": "vociferous",
+    "pos": "adj",
+    "definition": "making a loud and insistent demand",
+    "register": "vivid"
+  },
+  {
+    "word": "volubility",
+    "pos": "n",
+    "definition": "the quality of being fluent or talkative",
+    "register": "formal"
+  },
+  {
+    "word": "circumspect",
+    "pos": "adj",
+    "definition": "careful and cautious",
+    "register": "formal"
+  },
+  {
+    "word": "erst",
+    "pos": "adv",
+    "definition": "in the past",
+    "register": "formal"
+  },
+  {
+    "word": "inconsequential",
+    "pos": "adj",
+    "definition": "unimportant or insignificant",
+    "register": "formal"
+  },
+  {
+    "word": "murmur",
+    "pos": "n",
+    "definition": "a low, indistinct sound",
+    "register": "vivid"
+  },
+  {
+    "word": "noxious",
+    "pos": "adj",
+    "definition": "harmful or poisonous",
+    "register": "formal"
+  },
+  {
+    "word": "permeable",
+    "pos": "adj",
+    "definition": "allowing something to pass through",
+    "register": "formal"
+  },
+  {
+    "word": "petulancy",
+    "pos": "n",
+    "definition": "a feeling of annoyance",
+    "register": "vivid"
+  },
+  {
+    "word": "pugnacious",
+    "pos": "adj",
+    "definition": "having a fighting spirit",
+    "register": "vivid"
+  },
+  {
+    "word": "rumination",
+    "pos": "n",
+    "definition": "the act of thinking deeply",
+    "register": "formal"
+  },
+  {
+    "word": "stultify",
+    "pos": "v",
+    "definition": "to make someone feel foolish",
+    "register": "persuasive"
+  },
+  {
+    "word": "synchronous",
+    "pos": "adj",
+    "definition": "happening at the same time",
+    "register": "formal"
+  },
+  {
+    "word": "vestigial",
+    "pos": "adj",
+    "definition": "remaining or left over",
+    "register": "formal"
+  },
+  {
+    "word": "exasperate",
+    "pos": "v",
+    "definition": "to annoy or frustrate someone intensely",
+    "register": "vivid"
+  },
+  {
+    "word": "inadvertent",
+    "pos": "adj",
+    "definition": "done or happening without intention",
+    "register": "formal"
+  },
+  {
+    "word": "refute",
+    "pos": "v",
+    "definition": "to prove or show that something is false",
+    "register": "formal"
+  },
+  {
+    "word": "reiterate",
+    "pos": "v",
+    "definition": "to repeat or say something again",
+    "register": "formal"
+  },
+  {
+    "word": "resilient",
+    "pos": "adj",
+    "definition": "able to withstand or recover from difficult conditions",
+    "register": "formal"
+  },
+  {
+    "word": "ruminate",
+    "pos": "v",
+    "definition": "to think carefully and slowly about something",
+    "register": "formal"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Garvey",
+  "version": "1.0.0",
+  "description": "Keeps elevated vocabulary warm — one word at a time, in the corner of the screen.",
+  "permissions": ["storage", "alarms", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/icon16.png", "icons/icon48.png"],
+      "matches": ["http://*/*", "https://*/*"]
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Garvey — open options",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
